@@ -1,5 +1,14 @@
 [
   {
+    "id": 100,
+    "name": "Jesse Wattenhofer",
+    "value": 340,
+    "internalCode": "JRW-2121",
+    "supplier": "Wattenhofer Industries",
+    "warehouseLocation": "Aisle 0",
+    "lastAudit": "2026-01-12"
+  },
+  {
     "id": 101,
     "name": "Industrial Drill",
     "value": 120,
